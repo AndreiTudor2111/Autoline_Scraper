@@ -14,6 +14,13 @@ DB_PATH = "listings.db"
 SCREENSHOT_DIR = "screenshots"
 PYTHON_EXE = sys.executable
 
+# --- Ensure Playwright Browsers are Installed (Streamlit Cloud Fix) ---
+try:
+    subprocess.run([PYTHON_EXE, "-m", "playwright", "install", "chromium"], check=True)
+    print("Playwright browsers installed.")
+except Exception as e:
+    print(f"Error installing playwright browsers: {e}")
+
 # --- Helper Functions ---
 def get_data():
     if not os.path.exists(DB_PATH):

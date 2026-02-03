@@ -1,0 +1,6 @@
+streamlit
+playwright
+pandas
+Pillow
+requests
+beautifulsoup4
