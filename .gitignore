@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.env
+venv/
+env/
+
+# Data (Exclude actual scraped data from repo)
+listings.db
+screenshots/
+*.csv
+
+# Streamlit
+.streamlit/
